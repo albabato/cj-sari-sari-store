@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CJ Sari-sari Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+  <header class="bg-gray-800 text-white p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">My Store</h1>
+    <nav class="flex space-x-4">
+      <button onclick="openModal('locationModal')" class="hover:text-yellow-400">Location</button>
+      <button onclick="openModal('aboutModal')" class="hover:text-yellow-400">About</button>
+      <button onclick="openModal('servicesModal')" class="hover:text-yellow-400">Services</button>
+      <button onclick="openModal('contactModal')" class="hover:text-yellow-400">Contact</button>
+    </nav>
+  </header>
+
+  <main class="p-6">
+    <div class="flex justify-center">
+      <img src="store.jpg" alt="CJ Sari-sari Store" class="w-80 rounded shadow">
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 mt-10">
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h3 class="font-bold text-lg mb-2">Article One</h3>
+        <p>CJ Sari-Sari Store stands as a trusted corner store in the heart of the community, serving with a smile every day.</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h3 class="font-bold text-lg mb-2">Article Two</h3>
+        <p>Located at the heart of the community, CJ Sari-Sari Store offers convenience with a friendly touch.</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h3 class="font-bold text-lg mb-2">Article Three</h3>
+        <p>CJ Sari-Sari Store is a dependable small shop nestled in the community, offering essential items with friendly service every day.</p>
+      </div>
+    </div>
+  </main>
+
+  <div id="locationModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center">
+    <div class="bg-white p-6 rounded-lg shadow-lg max-w-md w-full">
+      <h2 class="text-2xl font-bold mb-4">Our Location</h2>
+      <p>Purok 4B Barangay Masaya near of La Fracia Resort</p>
+      <button onclick="closeModal('locationModal')" class="mt-4 bg-red-500 text-white px-4 py-2 rounded">Close</button>
+    </div>
+  </div>
+
+  <div id="aboutModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center">
+    <div class="bg-white p-6 rounded-lg shadow-lg max-w-md w-full">
+      <h2 class="text-2xl font-bold mb-4">About Us</h2>
+      <p>We are a family-owned sari-sari store serving with a smile since 2014.</p>
+      <button onclick="closeModal('aboutModal')" class="mt-4 bg-red-500 text-white px-4 py-2 rounded">Close</button>
+    </div>
+  </div>
+
+  <div id="servicesModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center">
+    <div class="bg-white p-6 rounded-lg shadow-lg max-w-md w-full">
+      <h2 class="text-2xl font-bold mb-4">Our Services</h2>
+      <ul class="list-disc ml-6">
+        <li>Groceries and daily essentials</li>
+        <li>Prepaid load and bills payment</li>
+        <li>Snacks and beverages</li>
+      </ul>
+      <button onclick="closeModal('servicesModal')" class="mt-4 bg-red-500 text-white px-4 py-2 rounded">Close</button>
+    </div>
+  </div>
+
+  <div id="contactModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center">
+    <div class="bg-white p-6 rounded-lg shadow-lg max-w-md w-full">
+      <h2 class="text-2xl font-bold mb-4">Contact Us</h2>
+      <p>📍 Address: Barangay Masaya, Town Proper</p>
+      <p>📞 Phone: 0912-345-6789</p>
+      <p>✉️ Email: cjsari-saristore@email.com</p>
+      <button onclick="closeModal('contactModal')" class="mt-4 bg-red-500 text-white px-4 py-2 rounded">Close</button>
+    </div>
+  </div>
+
+  <footer class="bg-gray-800 text-white text-center p-4 mt-10">
+    © 2025 My Website. All rights reserved.
+  </footer>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+  </script>
+
+</body>
+</html>
